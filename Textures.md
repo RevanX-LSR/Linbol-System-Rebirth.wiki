@@ -1,3 +1,5 @@
+In order to make the experience as good as possible, textures scale by body size and are 2 times the usual texture size of 2048x1024.
+
 * **8192** size textures are used for large solid bodies and gas giants. (>1500km radii)
 * **4096** size textures are used for mid sized (500-1500km radii) bodies
 * **2048** size textures are used for small sized (<500km radii) bodies
