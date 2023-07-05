@@ -3,18 +3,7 @@ Welcome to the Linbol-System-Rebirth wiki!
 This is a planet pack created in 2.67x (JNSQ) scale or 1/4 IRL Scale. This value was chosen to provide full compatibility with JNSQ and also for simplicity as many physics properties depend on the square of the radius of the body. To make up for the same surface gravity, the density was increased 4x and mass decreased 16x and all radiuses and orbits are shrunk 4x.
 
 Current version: v0.0
-Bodies 106
-Stars 4
-Planets 18
-Gas Giant 5
-Ice Giant 1
-Terrestrial 7
-Super-Earth 5
-Dwarf Planets 8
-Moons 70 + 1 Ice
-Sub-Moons 5
-Atm Bodies 37
-Ocean Bodies 9
+Bodies: 7 (4 stars, 3 planets)
 
 The original Linbol System had a much closer orbit around the sun than the new one. Although this will be scaled back a factor of 1000 for game stability.
 Linbol A and B are both formed at the same time as those in the Galileo Moving group (a group of stars with a proper motion about 24 km/s and centred 33 light years away. It is not a core star (the core is only about 7 light years across). Kaywell (which also features a very close binary) is also in the cluster but it has an extremely abnormal metallicity. Many of the nearby bright F and G type stars including Ciro is also originated from the cluster.
