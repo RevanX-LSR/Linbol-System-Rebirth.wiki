@@ -1,6 +1,6 @@
-**8192** size textures are used for large solid bodies and gas giants. (>1500km radii)
-**4096** size textures are used for mid sized (500-1500km radii) bodies
-**2048** size textures are used for small sized (<500km radii) bodies
+* **8192** size textures are used for large solid bodies and gas giants. (>1500km radii)
+* **4096** size textures are used for mid sized (500-1500km radii) bodies
+* **2048** size textures are used for small sized (<500km radii) bodies
 
 As of v0.1 there will be:
 * 7 8192 sized textures
