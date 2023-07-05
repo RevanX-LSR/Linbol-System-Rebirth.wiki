@@ -11,3 +11,4 @@ The outer system is an extremely far binary but it formed at the same time in th
 The secondary star is also not a flare star and not fully convective which is unusual for a red dwarf. It is one of the larger red dwarfs, but lighter than V4525, Grannus and Limnel(which may be an orange dwarf)
 The planetary system _will be_ extremely expansive and features 106 bodies including 4 stars, many which could be habitable. (More may be added later)
 
+Many planets have not been named yet due to lack of creativity. Names may be suggested over the page on the KSP forums or Discord.
