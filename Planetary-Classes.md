@@ -5,7 +5,7 @@ The following outlines the classes of planets used in this mod.
 * N - Earth-like (0.25-2M)
 * M - Earth-like (habitable) (<2.5M)
 * S - Super Earth (2-5M)
-* X - Mega Earth (5+M)
+* X - Mega Earth (5+M) or any other hazardous body
 * K - Super-earth (habitable) (>2.5M)
 ## Gaseous
 * O - Star
