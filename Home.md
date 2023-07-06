@@ -9,6 +9,6 @@ The original Linbol System had a much closer orbit around the sun than the new o
 Linbol A and B are both formed at the same time as those in the Galileo Moving group (a group of stars with a proper motion about 24 km/s and centred 33 light years away. It is not a core star (the core is only about 7 light years across). Kaywell (which also features a very close binary) is also in the cluster but it has an extremely abnormal metallicity. Many of the nearby bright F and G type stars including Ciro is also originated from the cluster.
 The outer system is an extremely far binary but it formed at the same time in the same molecular cloud. In terms of brightness, it is the 15th brightest star in the night sky although the surrounding starfield is much richer than Earth.
 The secondary star is also not a flare star and not fully convective which is unusual for a red dwarf. It is one of the larger red dwarfs, but lighter than V4525, Grannus and Limnel(which may be an orange dwarf)
-The planetary system _will be_ extremely expansive and features 106 bodies including 4 stars, many which could be habitable. (More may be added later)
+The planetary system _will be_ extremely expansive and features 119 bodies including 4 stars, many which could be habitable. (More may be added later)
 
 Many planets have not been named yet due to lack of creativity. Names may be suggested over the page on the KSP forums or Discord.
