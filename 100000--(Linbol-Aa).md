@@ -5,13 +5,13 @@ Although much less massive and luminous than other stars in the constellation, L
 # Statistics
 Note that all values for Sun are actually 1/4 scale IRL sun.
 
-> Mass: 1.171x Sun
-> Radius: 1.13x Sun
-> Temperature: 6300K
-> Spectral Class: F7V
-> Luminosity: 1.805x Sun
-> Distance from Sun: 4.87 light years
-> Age: 2.25/7 billion years
-> Metallicity: [Fe/H] +0.098 dex 
-> Metallicity: 110% solar metallicity
-> Number Of Planets: 12+3
+*  Mass: 1.171x Sun
+* Radius: 1.13x Sun
+* Temperature: 6300K
+* Spectral Class: F7V
+* Luminosity: 1.805x Sun
+* Distance from Sun: 4.87 light years
+* Age: 2.25/7 billion years
+* Metallicity: [Fe/H] +0.098 dex 
+* Metallicity: 110% solar metallicity
+* Number Of Planets: 12+3
