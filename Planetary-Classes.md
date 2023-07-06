@@ -13,3 +13,5 @@ The following outlines the classes of planets used in this mod.
 * J - Gas Giant (Type 1/2, >100M)
 * F - Gas Giant (Type 3-5)
 * I - Ice Giant
+## Dwarf/Moon
+* D - Moon or Dwarf Planet
