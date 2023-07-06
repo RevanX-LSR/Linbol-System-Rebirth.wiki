@@ -5,7 +5,7 @@ Although much less massive and luminous than other stars in the constellation, L
 # Statistics
 Note that all values for Sun are actually 1/4 scale IRL sun.
 
-*  Mass: 1.171x Sun
+* Mass: 1.171x Sun
 * Radius: 1.13x Sun
 * Temperature: 6300K
 * Spectral Class: F7V
@@ -15,3 +15,6 @@ Note that all values for Sun are actually 1/4 scale IRL sun.
 * Metallicity: [Fe/H] +0.098 dex 
 * Metallicity: 110% solar metallicity
 * Number Of Planets: 12+3
+
+# History
+Linbol Aa was first determined to be a solitary star. However, doppler spectroscopy proved otherwise. Later, the spectral class was revisd from F9V to F7V to compromise for the change in spectral lines. The binary, angularly separated by 2 degrees was determined to also be part of the system.
