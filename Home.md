@@ -13,4 +13,4 @@ The planetary system _will be_ extremely expansive and features 119 bodies inclu
 
 Due to the way the planets are made, the polar regions of all planets without an ice cap appear extremely distorted. Don't look at them! Also, this pack comes in Primary and Secondary, with primary being strongly encouraged for a challenge. Primary has not been implemented yet and conflicts with basically every planet pack.
 
-Many planets have not been named yet due to lack of creativity. Names may be suggested over the page on the KSP forums or Discord.
+Many planets have not been named yet due to lack of creativity. Names may be suggested over the page on the KSP forums or [Discord](https://discord.gg/8kSTBcDQ).
