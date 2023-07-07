@@ -15,6 +15,7 @@ Orbiting 105000 is very difficult due to high orbital velocity. You may need a r
 
 ## 106000 from Surface
 **Orbital Velocity: 9,775 m/s**
+
 easy
 
 ok seriously this is really hard even without an ssto. The Pressure asl is 33 atmospheres so bring a propeller plane or start at the mountain tops (they are really high) and the pressure there can be less than 2,000 Pa. Then use conventional but vacuum optimised engines (like Nervs) in conjunction with ludicrous wing area and multiple stages to reach orbit.
