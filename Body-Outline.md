@@ -22,7 +22,7 @@ Linbol AB - M-type main sequence star a third the size of Kerbol and fairly calm
   * 111010 - a tidally heated icy-carbonaceous moon with oceans slightly larger than 109040.
 * 112000 - a medium-sized ice giant known for its insane winds at the cloud layer.
   * 112010 - a large ice world with a vast underground ocean over 49 kilometers deep.
-* 114000 - a frozen ice-world with ancient lakes and 5+ kilometer spires.
+* 114000 - a frozen ice-world with ancient lakes, cryovolcanism and 5+ kilometer spires.
 * 115000 - a mysterious mega-earth in a distant and eccentric orbit with a deadly atmosphere.
   * 115010 - the tidally heated (but still frozen) dark moon of 115000.
 
