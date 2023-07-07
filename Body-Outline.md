@@ -12,7 +12,7 @@ Linbol AB - M-type main sequence star a third the size of Kerbol and fairly calm
   * 105030 - the furthest moon of 105000 that contains a thin atmosphere and deep canyons.
 * 106000 - a barren and inhospitable mega-earth 15 times the mass of 104000.
   * 106020 - the much more habitable but still cold moon of 106000.
-* The asteroid belt where future minor planets will be added.
+* _The asteroid belt where future minor planets will be added._
 * 109000 - a relatively small white water-cloud gas giant.
   * 109030 - the tidally heated orange desert moon 20% the mass of 103000.
 * 110000 - the largest gas giant with a large set of rings and 14 planned moons.
