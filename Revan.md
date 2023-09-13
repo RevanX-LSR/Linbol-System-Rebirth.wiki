@@ -1,4 +1,4 @@
-**Temperate Habitable Planet**
+**Temperate Ocean (Super-Earth(**
 # Statistics
 _“A super earth over twice the mass of 104000, this planet may seem less hospitable than Kerbin at first, but its thickened atmosphere and magnetic field block the dangerous levels of UV rays from its host star.”_
 * Radius: 2000 km
@@ -35,4 +35,4 @@ Difficulty for secondary system
 * * Much of surface difficult to land
 
 # Features
-The surface of 105000 consists of at least 5 continents. There are some massive mountains especially in the interior of continents and the occassional volcano although no peak reaches higher than the unofficially named Mount Heyu (18,468M) near 3° S, 178° W. The peak is notable as it is the only one to be made manually rather than with GIMP Solid Noise. The slopes of the mountain are about 20° although the highest part reaches 45° slope. It is thought to be a remnant of an old volcano. Other peaks probably come close although this is unknown how high they reach and due to their high prevalance of snow caps they may be up to 16,000 meters high.
+The surface of Revan is similar to Vera and Kerbin although much more temparate and the gray atmosphere gives a slightly dull mood to the planet. Surface features are very interesting and similar to Vera, with a layer of iron oxides rather than exposed silicate giving the reddish-brown layers at high altitudes.
