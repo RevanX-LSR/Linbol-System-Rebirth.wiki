@@ -25,14 +25,6 @@ Difficulty for secondary system
 * Ascent: 4/10
 * Difficulty: 13/30
 
-* Highlights (primary system):
-* * Extremely easy target for beginners
-* * Short transfer times for interplanetary missions
-* * Kerbin-like features and breathable atmosphere
-* Challenges:
-* * Rugged terrain deep into continents
-* * Somewhat high orbital velocity (high orbiting delta-v)
-* * Ocean covers most of the surface
 
 # Features
 Vera is the 4th planet in the Linbol-A system and is one of two habitable planets, the other being the larger Revan. It's an ocean world with more water than Revan (by surface percentage) although its oceans reach a depth of only 900 meters. The ice caps reach an altitude of 19,200m and contain 80% of the water on Vera. There is one active volcano reaching around 20,000 meters and mountain ranges are small accross the planet with a few high peaks inside them. The resource distribution is somewhat kerbin-like with the exception of metals which basically do not exist on the silicate planet and liquid water is easy to obtain to say the least, although Sodium Chloride and some calcium/carbonate ions are present in the oceans. Vera is somewhat similar to GPP's Tellumo in that it has a ring system and towering ice caps, although it is overall much smaller and warmer.
