@@ -1,11 +1,11 @@
-**Atmospheric Tectonic Moon**
+**Temperate Silicate (Selena)**
 # Statistics
 _“The 3rd moon from 105000 is also the largest. Huge canyons are found accross the system that highlight recent tectonic activity.”_
 * Radius: 600 km
 * Mass: 43.6 milikerbins
 * G at sea level: 0.31
 * Pressure ASL: 0.04
-* Atm Height: 100km
+* Atm Height: 97km
 * Scale Height: 16,377m
 * Class: D
 * Orbit: 114,000 km
@@ -34,4 +34,4 @@ Difficulty for secondary system
 * * Thin atmosphere that needs rockets to land
 
 # Features
-The surface of 105030 is primarily light gray in colour with huge canyons and fissures across the surface. The atmosphere is tenuous above the canyons but increases in the canyon depths to 0.04 atmosphere. Yes, this is inspired by Canyon from the original Linbol system.
+Canyon is a brown marble in a distant orbit with a thin but very tall atmosphere. Its apparent size is greater than the Moon's and it has canyons.
