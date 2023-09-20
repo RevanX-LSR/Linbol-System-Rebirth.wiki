@@ -32,8 +32,10 @@ Vera is the 4th planet in the Linbol-A system and is one of two habitable planet
 # Orbit
 Vera orbits Linbol-A at 0.8AU, inside the habitable zone. This gives it a black-body temperature of 286K with an albedo of 0.3. It can be as bright as -3.7 magnitude when it reaches a wide crescent phase on its orbit, reaching as little as 0.2AU from Revan. This makes it almost as bright as 106000, which has a full disk shining at Revan at opposition and is twice the radius (although almost twice as far away from both Revan and Linbol and with a lower albedo, its peak magnitude is 'just' -5).
 
-# Atmosphere
-Vera has a warm atmosphere of 93km and 0.92Atm comprised of ~80% nitrogen, 16% oxygen, 2.5% CO2 and 0.5% argon. Up to 6.5% water vapor could be present in the atmosphere due to its high temperature of 323K, which is not unbearable but does force settlers to more normal temperatures near the poles or high altitude. Greenhouse effect is slightly higher at 37K, but otherwise the high CO2, water vapor and low oxygen content is something to adapt to.
+# Composition
+Vera is a silicate planet with about 6 percent iron which is significantly lower than Revan's 18%. (It is thought that gravitational interactions brought Vera inward which caused it to have very little silicate and thus not much magnetic field. Its core did not cool, which allows it to (barely) protect against solar radiations.
 
+# Atmosphere
+Vera has a warm atmosphere of 93km and 0.92Atm comprised of ~80% nitrogen, 16% oxygen, 2.5% CO2 and 0.5% argon. Up to 6.5% water vapor could be present in the atmosphere due to its high temperature of 333K, which is inhospitable given high humidity. At high altitudes+latitudes, snow can form and temperature decreases 12K/km, allowing for setllement at mid-altitudes. However, this comes with the price of low pressure.
 # Rings
 Vera is one of 4 bodies to have a ring system, the others being Perbi, Wesboun and 111000. Of the four bodies, Vera is the smallest one and also has the smallest rings. Its rings are low-lying, with particles detected as low as 100km above the surface and it is believed that a relatively small moon broke up millions of years ago and the last bits are falling into Vera. Equatorial meteor showers are somewhat common and can reach 5 meteors and hour, and another asteroid could have broken up more recently suggested by the small blue rings. Vera's rings are uniquely rich in Copper, giving it the characteristic color. Vera's rings are extensively studied and treasured by astronomers.
